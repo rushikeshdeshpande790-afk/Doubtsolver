@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard - DoubtSolver</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="app-page faculty-app">
+  <header class="app-nav">
+    <a class="app-brand" href="/" aria-label="DoubtSolver home">
+      <span class="brand-mark">D</span>
+      <span>DoubtSolver</span>
+    </a>
+    <nav class="app-nav-links" aria-label="Faculty navigation">
+      <a class="active" href="#studentDoubts">Student doubts</a>
+    </nav>
+    <div class="app-nav-user">
+      <span id="userDisplay" class="app-user-name"></span>
+      <span class="app-role-chip faculty-role-chip">Faculty</span>
+      <button id="themeBtn" class="btn btn-outline btn-sm app-quiet-btn" onclick="toggleTheme()">Dark Mode</button>
+      <button class="btn btn-outline btn-sm app-quiet-btn" onclick="logout()">Log out</button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div id="adminMsg" class="alert hidden"></div>
+    <section class="faculty-hero">
+      <div class="app-hero-copy">
+        <span class="eyebrow">FACULTY WORKSPACE</span>
+        <h1>Every answer can spark an idea.</h1>
+        <p>Review student questions and share thoughtful guidance that helps learning click.</p>
+      </div>
+      <div class="faculty-hero-art">
+        <img class="app-hero-image" src="/faculty-illustration.svg" alt="" aria-hidden="true">
+        <button id="refreshDoubtsBtn" class="btn btn-primary app-primary-btn">Refresh questions <span aria-hidden="true">↻</span></button>
+      </div>
+    </section>
+    <div id="facultySummary" class="faculty-summary"></div>
+    <section class="app-card faculty-list-card" id="studentDoubts">
+      <div class="app-section-heading">
+        <div>
+          <span class="eyebrow">YOUR CLASSROOM</span>
+          <h2>Student questions</h2>
+        </div>
+        <span class="app-section-note">A little guidance goes a long way.</span>
+      </div>
+      <div id="adminDoubtsList">Loading doubts...</div>
+    </section>
+  </main>
+
+  <script src="/common.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>

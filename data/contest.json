@@ -1,0 +1,331 @@
+{
+  "contest": {
+    "durationMinutes": 90,
+    "name": "DS Lab Coding Challenge 2026",
+    "startTimeEpoch": 0,
+    "status": "not_started"
+  },
+  "participants": [
+    {
+      "doubts": [
+        {
+          "answer": "Apache Hadoop is an open-source framework that enables distributed storage and parallel processing of large datasets across clusters of computers.",
+          "createdAt": 1797859233,
+          "id": "D1797859233-1",
+          "question": "what is hadoop , where it is used?",
+          "status": "answered",
+          "subject": "Database"
+        }
+      ],
+      "fullName": "Ram Mohan",
+      "key": "ram",
+      "lastAcceptedTime": 0,
+      "problemsSolved": 0,
+      "submissions": [],
+      "totalPenalty": 0,
+      "username": "ram"
+    },
+    {
+      "doubts": [],
+      "fullName": "Sayali Deshpande",
+      "key": "sayali",
+      "lastAcceptedTime": 0,
+      "problemsSolved": 0,
+      "submissions": [],
+      "totalPenalty": 0,
+      "username": "sayali"
+    },
+    {
+      "doubts": [],
+      "fullName": "Vikram Joshi",
+      "key": "vikram_joshi",
+      "lastAcceptedTime": 19,
+      "problemsSolved": 1,
+      "submissions": [
+        {
+          "answer": "42",
+          "minute": 8,
+          "problemId": "P1",
+          "verdict": "WA"
+        },
+        {
+          "answer": "44",
+          "minute": 19,
+          "problemId": "P1",
+          "verdict": "AC"
+        }
+      ],
+      "totalPenalty": 39,
+      "username": "vikram_joshi"
+    },
+    {
+      "doubts": [],
+      "fullName": "Aarav Sharma",
+      "key": "aarav_sharma",
+      "lastAcceptedTime": 25,
+      "problemsSolved": 4,
+      "submissions": [
+        {
+          "answer": "44",
+          "minute": 4,
+          "problemId": "P1",
+          "verdict": "AC"
+        },
+        {
+          "answer": "31",
+          "minute": 11,
+          "problemId": "P2",
+          "verdict": "AC"
+        },
+        {
+          "answer": "40",
+          "minute": 15,
+          "problemId": "P3",
+          "verdict": "WA"
+        },
+        {
+          "answer": "48",
+          "minute": 18,
+          "problemId": "P3",
+          "verdict": "AC"
+        },
+        {
+          "answer": "0.75",
+          "minute": 25,
+          "problemId": "P4",
+          "verdict": "AC"
+        }
+      ],
+      "totalPenalty": 78,
+      "username": "aarav_sharma"
+    },
+    {
+      "doubts": [],
+      "fullName": "Kabir Khan",
+      "key": "kabir_khan",
+      "lastAcceptedTime": 21,
+      "problemsSolved": 2,
+      "submissions": [
+        {
+          "answer": "44",
+          "minute": 9,
+          "problemId": "P1",
+          "verdict": "AC"
+        },
+        {
+          "answer": "48",
+          "minute": 21,
+          "problemId": "P3",
+          "verdict": "AC"
+        }
+      ],
+      "totalPenalty": 30,
+      "username": "kabir_khan"
+    },
+    {
+      "doubts": [
+        {
+          "answer": "heap is a data structure",
+          "createdAt": 1796134731,
+          "id": "D1796134731-1",
+          "question": "what is heap and how we can use in real world problem?",
+          "status": "answered",
+          "subject": "data structure"
+        }
+      ],
+      "fullName": "deshpande rushikesh",
+      "key": "rushi",
+      "lastAcceptedTime": 0,
+      "problemsSolved": 0,
+      "submissions": [],
+      "totalPenalty": 0,
+      "username": "Rushi"
+    },
+    {
+      "doubts": [],
+      "fullName": "Ananya Iyer",
+      "key": "ananya_iyer",
+      "lastAcceptedTime": 29,
+      "problemsSolved": 3,
+      "submissions": [
+        {
+          "answer": "44",
+          "minute": 7,
+          "problemId": "P1",
+          "verdict": "AC"
+        },
+        {
+          "answer": "16",
+          "minute": 10,
+          "problemId": "P2",
+          "verdict": "WA"
+        },
+        {
+          "answer": "31",
+          "minute": 16,
+          "problemId": "P2",
+          "verdict": "AC"
+        },
+        {
+          "answer": "48",
+          "minute": 29,
+          "problemId": "P3",
+          "verdict": "AC"
+        }
+      ],
+      "totalPenalty": 72,
+      "username": "ananya_iyer"
+    },
+    {
+      "doubts": [],
+      "fullName": "Rohan Verma",
+      "key": "rohan_verma",
+      "lastAcceptedTime": 28,
+      "problemsSolved": 3,
+      "submissions": [
+        {
+          "answer": "44",
+          "minute": 5,
+          "problemId": "P1",
+          "verdict": "AC"
+        },
+        {
+          "answer": "31",
+          "minute": 12,
+          "problemId": "P2",
+          "verdict": "AC"
+        },
+        {
+          "answer": "15",
+          "minute": 28,
+          "problemId": "P5",
+          "verdict": "AC"
+        }
+      ],
+      "totalPenalty": 45,
+      "username": "rohan_verma"
+    },
+    {
+      "doubts": [],
+      "fullName": "Meera Nair",
+      "key": "meera_nair",
+      "lastAcceptedTime": 21,
+      "problemsSolved": 2,
+      "submissions": [
+        {
+          "answer": "44",
+          "minute": 9,
+          "problemId": "P1",
+          "verdict": "AC"
+        },
+        {
+          "answer": "48",
+          "minute": 21,
+          "problemId": "P3",
+          "verdict": "AC"
+        }
+      ],
+      "totalPenalty": 30,
+      "username": "meera_nair"
+    },
+    {
+      "doubts": [],
+      "fullName": "Sneha Desai",
+      "key": "sneha_desai",
+      "lastAcceptedTime": 0,
+      "problemsSolved": 0,
+      "submissions": [
+        {
+          "answer": "30",
+          "minute": 14,
+          "problemId": "P2",
+          "verdict": "WA"
+        }
+      ],
+      "totalPenalty": 0,
+      "username": "sneha_desai"
+    },
+    {
+      "doubts": [],
+      "fullName": "rushikesh d",
+      "key": "rushikesh",
+      "lastAcceptedTime": 0,
+      "problemsSolved": 0,
+      "submissions": [],
+      "totalPenalty": 0,
+      "username": "rushikesh"
+    },
+    {
+      "doubts": [],
+      "fullName": "Priya Patel",
+      "key": "priya_patel",
+      "lastAcceptedTime": 30,
+      "problemsSolved": 4,
+      "submissions": [
+        {
+          "answer": "44",
+          "minute": 6,
+          "problemId": "P1",
+          "verdict": "AC"
+        },
+        {
+          "answer": "31",
+          "minute": 14,
+          "problemId": "P2",
+          "verdict": "AC"
+        },
+        {
+          "answer": "48",
+          "minute": 22,
+          "problemId": "P3",
+          "verdict": "AC"
+        },
+        {
+          "answer": "0.75",
+          "minute": 30,
+          "problemId": "P4",
+          "verdict": "AC"
+        }
+      ],
+      "totalPenalty": 72,
+      "username": "priya_patel"
+    }
+  ],
+  "problems": [
+    {
+      "correctAnswer": "44",
+      "id": "P1",
+      "points": 100,
+      "statement": "Find the sum of all even Fibonacci numbers not exceeding 100 (starting 1, 2, 3, 5, 8, ...).",
+      "title": "Sum of Even Fibonacci Numbers"
+    },
+    {
+      "correctAnswer": "31",
+      "id": "P2",
+      "points": 100,
+      "statement": "What is the maximum number of nodes in a binary tree of height 4 (root at height 0)?",
+      "title": "Binary Tree Max Nodes"
+    },
+    {
+      "correctAnswer": "48",
+      "id": "P3",
+      "points": 150,
+      "statement": "Evaluate the postfix expression: 5 3 + 8 2 - *",
+      "title": "Postfix Expression Value"
+    },
+    {
+      "correctAnswer": "0.75",
+      "id": "P4",
+      "points": 150,
+      "statement": "A hash table has 16 buckets and 12 items. What is its load factor as a decimal (e.g. 0.50)?",
+      "title": "Hash Table Load Factor"
+    },
+    {
+      "correctAnswer": "15",
+      "id": "P5",
+      "points": 200,
+      "statement": "How many edges are in a complete undirected graph K6 with 6 vertices?",
+      "title": "Graph Edges in K6"
+    }
+  ]
+}

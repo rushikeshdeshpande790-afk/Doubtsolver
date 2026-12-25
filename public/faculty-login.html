@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Login - DoubtSolver</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="auth-page faculty-auth">
+  <header class="auth-nav">
+    <a class="landing-brand" href="/" aria-label="DoubtSolver home">
+      <span class="brand-mark">D</span><span>DoubtSolver</span>
+    </a>
+    <div class="auth-nav-actions">
+      <a class="auth-switch-link" href="/faculty-register.html">Faculty registration</a>
+      <button id="themeBtn" class="btn btn-outline btn-sm auth-theme-btn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-layout">
+      <div class="auth-intro">
+        <span class="landing-kicker">FACULTY COMMUNITY</span>
+        <h1>A great answer can change everything.</h1>
+        <p>Share your knowledge, guide a student, and help their next big idea click.</p>
+        <img src="/faculty-illustration.svg" alt="" aria-hidden="true">
+        <div class="auth-quote"><span>✦</span> Your guidance makes a difference.</div>
+      </div>
+
+      <div class="auth-form-panel">
+        <span class="auth-form-kicker">FACULTY PORTAL</span>
+        <h2 class="auth-form-title">Faculty sign in</h2>
+        <p class="auth-form-description">Open your workspace and see the questions waiting for you.</p>
+        <div id="loginMsg" class="alert hidden"></div>
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="username">Faculty username</label>
+            <input id="username" class="input" type="text" autocomplete="username" required>
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input id="password" class="input" type="password" autocomplete="current-password" required>
+          </div>
+          <button id="submitBtn" type="submit" class="btn btn-primary btn-block auth-submit">Sign in to faculty workspace</button>
+        </form>
+        <p class="auth-bottom-link">New faculty member? <a href="/faculty-register.html">Create a faculty account</a></p>
+        <p class="auth-role-switch">Here to ask a question? <a href="/login.html">Student sign in</a></p>
+      </div>
+    </section>
+    <p class="auth-back-link"><a href="/">← Back to DoubtSolver</a></p>
+  </main>
+
+  <script src="/common.js"></script>
+  <script>
+    syncThemeButton();
+    document.getElementById("loginForm").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const button = document.getElementById("submitBtn");
+      button.disabled = true;
+      button.textContent = "Signing in...";
+      showMessage("loginMsg", "");
+
+      try {
+        const data = await api("/api/login", {
+          method: "POST",
+          skipAuthRedirect: true,
+          body: JSON.stringify({
+            username: document.getElementById("username").value.trim(),
+            password: document.getElementById("password").value,
+            role: "faculty"
+          })
+        });
+        if (data.role !== "faculty" && data.role !== "admin") {
+          throw new Error("This account is not a faculty account.");
+        }
+        sessionStorage.setItem("token", data.token);
+        sessionStorage.setItem("role", data.role);
+        sessionStorage.setItem("username", data.username);
+        sessionStorage.setItem("fullName", data.fullName);
+        window.location.replace("/admin.html");
+      } catch (err) {
+        showMessage("loginMsg", err.message, "error");
+        button.disabled = false;
+        button.textContent = "Sign in to faculty workspace";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Faculty helping students learn</title>
+  <desc id="desc">A friendly teacher shares an idea with two students and a floating lightbulb.</desc>
+  <path d="M56 207c0-83 67-150 150-150h125c77 0 139 62 139 139v27c0 78-63 141-141 141H194c-76 0-138-62-138-138v-19Z" fill="#FFF2C6"/>
+  <path d="M119 84c15-12 33-18 54-19M397 304c-14 13-31 22-50 26" stroke="#E8BE58" stroke-width="7" stroke-linecap="round"/>
+  <path d="m93 155 10-17 17 10-10 17zM423 173l8-14 14 8-8 14zM138 308l8-13 13 8-8 13z" fill="#FB7185"/>
+  <circle cx="385" cy="90" r="34" fill="#fff" stroke="#24292F" stroke-width="4"/>
+  <path d="M373 88c0-7 5-12 12-12s12 5 12 12c0 8-8 10-10 17h-4c-2-7-10-9-10-17Z" fill="#FFD65A" stroke="#24292F" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M382 108h7M384 114h4" stroke="#24292F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M82 231c0-20 16-36 36-36s36 16 36 36-16 36-36 36h-7l-16 11 4-19c-10-7-17-17-17-28Z" fill="#FDC9D3" stroke="#24292F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M110 225c0-4 3-7 7-7s7 3 7 7c0 5-7 6-7 11M117 245v1" stroke="#24292F" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M156 254c0-26 21-47 47-47s47 21 47 47v48H156v-48Z" fill="#8CB7F4" stroke="#24292F" stroke-width="5"/>
+  <circle cx="203" cy="181" r="34" fill="#E9B79A" stroke="#24292F" stroke-width="5"/>
+  <path d="M170 178c2-24 18-40 39-38 14 1 24 11 27 25-12 0-23-6-30-14-6 10-18 18-36 19Z" fill="#39343A" stroke="#24292F" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="192" cy="182" r="3" fill="#24292F"/><circle cx="214" cy="182" r="3" fill="#24292F"/>
+  <path d="M196 195c5 4 11 4 16 0" stroke="#24292F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M180 302v26M225 302v26" stroke="#24292F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M149 328h28M211 328h28" stroke="#24292F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M247 248c0-18 15-33 33-33s33 15 33 33v39h-66v-39Z" fill="#F3A261" stroke="#24292F" stroke-width="5"/>
+  <circle cx="280" cy="183" r="27" fill="#D99D78" stroke="#24292F" stroke-width="5"/>
+  <path d="M254 178c2-19 14-32 31-31 11 1 20 9 22 21-10 0-18-5-24-11-5 8-14 14-29 15Z" fill="#4B3A35" stroke="#24292F" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="271" cy="184" r="2.5" fill="#24292F"/><circle cx="289" cy="184" r="2.5" fill="#24292F"/>
+  <path d="M273 196c4 3 9 3 13 0" stroke="#24292F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M253 286v36M307 286v36" stroke="#24292F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M244 324h21M297 324h21" stroke="#24292F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M312 245c0-15 12-27 27-27s27 12 27 27v45h-54v-45Z" fill="#83C9A6" stroke="#24292F" stroke-width="5"/>
+  <circle cx="339" cy="187" r="27" fill="#F0C3A6" stroke="#24292F" stroke-width="5"/>
+  <path d="M313 183c2-19 14-32 31-31 11 1 20 9 22 21-10 0-18-5-24-11-5 8-14 14-29 15Z" fill="#5A4039" stroke="#24292F" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="330" cy="188" r="2.5" fill="#24292F"/><circle cx="348" cy="188" r="2.5" fill="#24292F"/>
+  <path d="M332 200c4 3 9 3 13 0" stroke="#24292F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M321 290v32M357 290v32" stroke="#24292F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M313 324h17M350 324h17" stroke="#24292F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M196 233h38v35h-38z" fill="#fff" stroke="#24292F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M205 245h20M205 254h14" stroke="#8CB7F4" stroke-width="3" stroke-linecap="round"/>
+  <path d="m281 107 7-14 7 14 16 3-12 11 3 16-14-8-14 8 3-16-12-11 16-3Z" fill="#FFD65A" stroke="#24292F" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

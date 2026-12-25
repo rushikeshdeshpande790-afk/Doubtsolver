@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Workspace - DoubtSolver</title>
+  <script>
+    const role = sessionStorage.getItem("role");
+    if (sessionStorage.getItem("token") && (role === "faculty" || role === "admin")) {
+      window.location.replace("/admin.html");
+    } else {
+      window.location.replace("/faculty-login.html");
+    }
+  </script>
+</head>
+<body></body>
+</html>

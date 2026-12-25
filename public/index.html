@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffdf7">
+  <title>DoubtSolver - Learn by asking</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="landing-page">
+  <header class="landing-nav">
+    <a class="landing-brand" href="/" aria-label="DoubtSolver home">
+      <span class="brand-mark">D</span>
+      <span>DoubtSolver</span>
+    </a>
+    <nav class="landing-nav-links" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="/faculty-login.html">Faculty</a>
+    </nav>
+    <div class="landing-nav-actions">
+      <a href="/login.html" class="landing-login">Log in</a>
+      <a href="/register.html" class="btn btn-primary landing-nav-cta">Join for free</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="landing-hero">
+      <div class="landing-hero-copy">
+        <span class="landing-kicker"><span class="kicker-spark">✦</span> YOUR QUESTIONS. REAL PROGRESS.</span>
+        <h1>Curiosity looks<br>good on <span>you.</span></h1>
+        <p class="landing-lede">Big questions start small. Ask what’s on your mind and get thoughtful answers from your faculty.</p>
+        <div class="landing-hero-actions" id="heroActions">
+          <a href="/register.html" class="btn btn-primary landing-primary-btn">Start learning <span aria-hidden="true">→</span></a>
+          <a href="/login.html" class="landing-secondary-link">I already have an account</a>
+        </div>
+        <div class="landing-proof">
+          <div class="proof-avatars" aria-hidden="true">
+            <span> S </span><span> A </span><span> R </span>
+          </div>
+          <p>A friendly place to <strong>ask, learn, and grow.</strong></p>
+        </div>
+      </div>
+
+      <div class="landing-hero-art">
+        <span class="art-sticker sticker-top">ASK AWAY!</span>
+        <span class="art-sticker sticker-bottom">GREAT QUESTION <span aria-hidden="true">✦</span></span>
+        <img src="/learning-illustration.svg" alt="A cheerful open book surrounded by a lightbulb, a question bubble, and colorful stars">
+      </div>
+    </section>
+
+    <section class="landing-how" id="how-it-works">
+      <div class="landing-section-heading">
+        <span class="landing-kicker">LEARNING, WITHOUT THE LONELY</span>
+        <h2>One question can open<br>up a whole new idea.</h2>
+        <p>No getting stuck in silence. Your questions and faculty answers stay together, so you can come back whenever you need.</p>
+      </div>
+      <div class="learning-steps">
+        <article class="learning-step step-ask">
+          <div class="step-visual" aria-hidden="true">
+            <span class="step-number">01</span>
+            <span class="step-emoji">💭</span>
+          </div>
+          <h3>Ask freely</h3>
+          <p>Share what you’re working on and where you got stuck.</p>
+        </article>
+        <article class="learning-step step-answer">
+          <div class="step-visual" aria-hidden="true">
+            <span class="step-number">02</span>
+            <span class="step-emoji">📚</span>
+          </div>
+          <h3>Learn together</h3>
+          <p>Faculty can respond with a clear explanation just for you.</p>
+        </article>
+        <article class="learning-step step-grow">
+          <div class="step-visual" aria-hidden="true">
+            <span class="step-number">03</span>
+            <span class="step-emoji">🌱</span>
+          </div>
+          <h3>Keep growing</h3>
+          <p>Find your question and its answer together in your dashboard.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-bottom-cta">
+      <div>
+        <span class="landing-kicker">YOUR NEXT “AHA!” MOMENT IS WAITING</span>
+        <h2>Ready to ask your first question?</h2>
+      </div>
+      <a href="/register.html" class="btn btn-primary landing-primary-btn">Let’s get started <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <a class="landing-brand" href="/" aria-label="DoubtSolver home">
+      <span class="brand-mark">D</span>
+      <span>DoubtSolver</span>
+    </a>
+    <span>Made for curious minds.</span>
+    <a href="/faculty-login.html">Faculty sign in</a>
+  </footer>
+
+  <script src="/common.js"></script>
+  <script>
+    const role = sessionStorage.getItem("role");
+    if (getToken() && role) {
+      const isFaculty = role === "faculty" || role === "admin";
+      const actions = document.getElementById("heroActions");
+      actions.textContent = "";
+      const link = el("a", "btn btn-primary landing-primary-btn",
+        isFaculty ? "Open faculty workspace" : "Go to my questions");
+      link.href = isFaculty ? "/admin.html" : "/dashboard.html";
+      actions.appendChild(link);
+    }
+  </script>
+</body>
+</html>

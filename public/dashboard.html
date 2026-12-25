@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - DoubtSolver</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="app-page student-app">
+  <header class="app-nav">
+    <a class="app-brand" href="/" aria-label="DoubtSolver home">
+      <span class="brand-mark">D</span>
+      <span>DoubtSolver</span>
+    </a>
+    <nav class="app-nav-links" aria-label="Student navigation">
+      <a class="active" href="#askQuestion">Ask a doubt</a>
+      <a href="#myQuestions">My questions</a>
+      <a href="#communityQuestions">Community</a>
+    </nav>
+    <div class="app-nav-user">
+      <span id="userDisplay" class="app-user-name"></span>
+      <span class="app-role-chip">Student</span>
+      <button id="themeBtn" class="btn btn-outline btn-sm app-quiet-btn" onclick="toggleTheme()">Dark Mode</button>
+      <button class="btn btn-outline btn-sm app-quiet-btn" onclick="logout()">Log out</button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div id="dashError" class="alert hidden"></div>
+    <section class="student-hero">
+      <div class="app-hero-copy">
+        <span class="eyebrow">STUDENT PORTAL</span>
+        <h1>How can we help you learn?</h1>
+        <p>Ask a doubt and keep the complete question, response, and status together.</p>
+      </div>
+      <img class="app-hero-image" src="/learning-illustration.svg" alt="" aria-hidden="true">
+    </section>
+
+    <section class="community-panel" id="communityQuestions">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">SHARED LEARNING</span>
+          <h2>Questions from Other Students</h2>
+        </div>
+        <div class="community-heading-actions">
+          <div id="communitySummary" class="doubt-summary"></div>
+          <button id="refreshCommunityBtn" type="button" class="btn btn-outline btn-sm">Refresh</button>
+        </div>
+      </div>
+      <div id="communityDoubtsList" class="community-doubts-grid">Loading community questions...</div>
+    </section>
+
+    <div class="student-layout">
+      <section class="app-card doubt-form-card" id="askQuestion">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">NEW QUESTION</span>
+            <h2>Ask a Doubt</h2>
+          </div>
+        </div>
+        <form id="doubtForm">
+          <div class="form-group">
+            <label for="doubtSubject">Subject</label>
+            <input id="doubtSubject" class="input" type="text" maxlength="100" placeholder="e.g. Data Structures" required>
+          </div>
+          <div class="form-group">
+            <label for="doubtQuestion">Your doubt</label>
+            <textarea id="doubtQuestion" rows="7" maxlength="2000" placeholder="Describe the problem, what you tried, and where you need help..." required></textarea>
+          </div>
+          <button id="askBtn" type="submit" class="btn btn-primary btn-block">Submit doubt</button>
+        </form>
+      </section>
+
+      <section class="doubts-panel" id="myQuestions">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">MY ACTIVITY</span>
+            <h2>Asked Questions</h2>
+          </div>
+          <div id="doubtSummary" class="doubt-summary"></div>
+        </div>
+        <div id="doubtsList">Loading doubts...</div>
+      </section>
+    </div>
+
+  </main>
+
+  <script src="/common.js"></script>
+  <script src="/dashboard.js?v=2"></script>
+</body>
+</html>

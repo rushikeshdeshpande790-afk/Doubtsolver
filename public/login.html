@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - DoubtSolver</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="auth-page student-auth">
+  <header class="auth-nav">
+    <a class="landing-brand" href="/" aria-label="DoubtSolver home">
+      <span class="brand-mark">D</span><span>DoubtSolver</span>
+    </a>
+    <div class="auth-nav-actions">
+      <a class="auth-switch-link" href="/faculty-login.html">Faculty sign in</a>
+      <button id="themeBtn" class="btn btn-outline btn-sm auth-theme-btn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-layout">
+      <div class="auth-intro">
+        <span class="landing-kicker">WELCOME BACK, CURIOUS MIND</span>
+        <h1 id="authIntroTitle">Your next “aha!” starts here.</h1>
+        <p id="authIntroText">Pick up where you left off. Your questions and faculty answers are waiting for you.</p>
+        <img src="/learning-illustration.svg" alt="" aria-hidden="true">
+        <div class="auth-quote"><span>✦</span> Keep asking. Keep growing.</div>
+      </div>
+
+      <div class="auth-form-panel">
+        <span class="auth-form-kicker">STUDENT PORTAL</span>
+        <h2 class="auth-form-title" id="loginTitle">Sign in</h2>
+        <p class="auth-form-description">Enter your details to open your learning space.</p>
+        <div id="loginMsg" class="alert hidden"></div>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input id="username" class="input" type="text" autocomplete="username" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+            <input id="password" class="input" type="password" autocomplete="current-password" required>
+            <button type="button" id="togglePwd" class="toggle-pwd-btn">Show</button>
+            </div>
+          </div>
+
+          <button id="submitBtn" type="submit" class="btn btn-primary btn-block auth-submit">Sign in</button>
+        </form>
+
+        <p class="auth-bottom-link">New to DoubtSolver? <a href="/register.html">Create a student account</a></p>
+      </div>
+    </section>
+    <p class="auth-back-link"><a href="/">← Back to DoubtSolver</a></p>
+  </main>
+
+  <script src="/common.js"></script>
+  <script>
+    syncThemeButton();
+    if (new URLSearchParams(window.location.search).get("role") === "faculty") {
+      document.getElementById("loginTitle").textContent = "Faculty Sign In";
+      document.querySelector(".auth-form-kicker").textContent = "FACULTY PORTAL";
+      document.getElementById("authIntroTitle").textContent = "A great answer can change everything.";
+      document.getElementById("authIntroText").textContent = "Sign in to guide students and help their next big idea click.";
+    }
+
+    const pwdInput = document.getElementById("password");
+    const toggleBtn = document.getElementById("togglePwd");
+    toggleBtn.addEventListener("click", () => {
+      const isHidden = pwdInput.type === "password";
+      pwdInput.type = isHidden ? "text" : "password";
+      toggleBtn.textContent = isHidden ? "Hide" : "Show";
+    });
+
+    document.getElementById("loginForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      showMessage("loginMsg", "");
+      const btn = document.getElementById("submitBtn");
+      btn.disabled = true;
+      btn.textContent = "Signing in...";
+
+      try {
+        const data = await api("/api/login", {
+          method: "POST",
+          skipAuthRedirect: true,
+          body: JSON.stringify({
+            username: document.getElementById("username").value.trim(),
+            password: pwdInput.value,
+            role: "participant"
+          })
+        });
+
+        sessionStorage.setItem("token", data.token);
+        sessionStorage.setItem("role", data.role);
+        sessionStorage.setItem("username", data.username);
+        sessionStorage.setItem("fullName", data.fullName);
+
+        if (data.role === "admin" || data.role === "faculty") {
+          window.location.replace("/admin.html");
+        } else {
+          window.location.replace("/dashboard.html");
+        }
+      } catch (err) {
+        showMessage("loginMsg", err.message, "error");
+        btn.disabled = false;
+        btn.textContent = "Login";
+      }
+    });
+  </script>
+</body>
+</html>

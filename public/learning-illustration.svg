@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Curious minds learn together</title>
+  <desc id="desc">A colorful open book with a smiling face, surrounded by a lightbulb and question bubbles.</desc>
+  <path d="M92 271c0-126 102-228 228-228s228 102 228 228-102 228-228 228S92 397 92 271Z" fill="#FFF2C6"/>
+  <path d="M136 123c-30 30-49 70-52 115" stroke="#F7B844" stroke-width="8" stroke-linecap="round"/>
+  <path d="M503 383c22-24 36-54 41-87" stroke="#F7B844" stroke-width="8" stroke-linecap="round"/>
+  <path d="m138 159 14-17 17 14-14 17zM496 151l10-17 17 10-10 17zM108 347l10-13 13 10-10 13z" fill="#FB7185"/>
+  <path d="M464 408l9-15 15 9-9 15z" fill="#4F9B77"/>
+  <circle cx="488" cy="228" r="44" fill="#fff" stroke="#20252B" stroke-width="5"/>
+  <path d="M473 222c0-9 7-16 16-16s16 7 16 16c0 11-11 13-14 23h-5c-2-10-13-12-13-23Z" fill="#FFD65A" stroke="#20252B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M483 251h12M486 260h6" stroke="#20252B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M516 277c0-21 17-38 38-38s38 17 38 38-17 38-38 38h-8l-17 12 4-20c-9-7-15-18-15-30Z" fill="#BDE8D0" stroke="#20252B" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M548 270c0-4 3-7 7-7s7 3 7 7c0 6-7 7-7 13M555 293v1" stroke="#20252B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M122 256c0-17 14-31 31-31s31 14 31 31-14 31-31 31h-6l-14 10 3-16c-9-5-15-14-15-25Z" fill="#FDC9D3" stroke="#20252B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M148 249c0-4 3-7 7-7s7 3 7 7c0 5-7 6-7 11M155 269v1" stroke="#20252B" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M207 326c28-22 66-29 113-20v123c-46-10-84-4-113 19V326Z" fill="#fff" stroke="#20252B" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M433 326c-28-22-66-29-113-20v123c46-10 84-4 113 19V326Z" fill="#fff" stroke="#20252B" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M320 310v120" stroke="#20252B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M225 350c22-10 47-12 73-8M225 372c22-10 47-12 73-8M415 350c-22-10-47-12-73-8M415 372c-22-10-47-12-73-8" stroke="#C9D5E4" stroke-width="6" stroke-linecap="round"/>
+  <path d="M212 327c14-26 39-41 68-43 21-1 35 6 40 17 5-11 19-18 40-17 29 2 54 17 68 43-34-12-72-9-108 4-36-13-74-16-108-4Z" fill="#F4A261" stroke="#20252B" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="294" cy="317" r="4" fill="#20252B"/>
+  <circle cx="346" cy="317" r="4" fill="#20252B"/>
+  <path d="M304 329c8 8 24 8 32 0" stroke="#20252B" stroke-width="4" stroke-linecap="round"/>
+  <path d="m304 244 13-23 13 23h-26Z" fill="#F4A261" stroke="#20252B" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M181 447c37 23 84 35 139 35s102-12 139-35" stroke="#20252B" stroke-width="7" stroke-linecap="round"/>
+  <path d="m324 157 8 16 18 3-13 12 3 18-16-9-16 9 3-18-13-12 18-3 8-16Z" fill="#FFD65A" stroke="#20252B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m409 213 5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2 5-10Z" fill="#83C9A6" stroke="#20252B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M211 204c8-8 18-12 30-12" stroke="#20252B" stroke-width="4" stroke-linecap="round"/>
+</svg>
