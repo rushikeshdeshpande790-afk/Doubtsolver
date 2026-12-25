@@ -1,4 +1,4 @@
-# Coding Contest Leaderboard (C++17 + Data Structures)
+# DoubtSolver (C++17 + Data Structures)
 
 A full-stack **Coding Contest Leaderboard** built for a 2nd-year engineering Data Structures course using **C++17** (custom Hash Table, custom Max-Heap, custom SHA-256) and **plain HTML/CSS/vanilla JavaScript**. No database and no frontend or backend frameworks.
 
